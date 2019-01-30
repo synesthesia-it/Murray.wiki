@@ -1,3 +1,3 @@
 Welcome to the Murray wiki!
 
-Development in progress
+Complete wiki is under construction.
