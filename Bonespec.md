@@ -39,7 +39,7 @@ Main properties are:
 - `placeholder`: A `String` in template filenames that will be replaced by `name`
 - `createSubfolder`: A `bool` value that, if true, will enclose generated files in a folder named exactly `name`
 - `folderPath`: Destination folder path where resolved templates will be installed. If a `destinationBaseFolder` has been specified in main `Bonespec.json`, it will be prepended.
--  `targets`: XCode specific targets that will included installed files. This will probably be removed when Plugins will be implemented
+-  `pluginData`: A generic object containing plugin-specific data
 - `description`: A descriptive text that will be printed out with `murray bone list`
 - `subBones`: A list of bone names that will be included in current resolution
 - `files`: A list of file paths (relative to Bonespec.json) with every file template that needs to be copied and resolved.
