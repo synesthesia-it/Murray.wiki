@@ -44,3 +44,7 @@ Main properties are:
 - `subBones`: A list of bone names that will be included in current resolution
 - `files`: A list of file paths (relative to Bonespec.json) with every file template that needs to be copied and resolved.
 - `otherFilesRules`: an array of `ReplacingRules` (see below)
+
+## ReplacingRules
+
+TBD
