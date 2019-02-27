@@ -36,15 +36,31 @@ When `murray bone new` command is executed, it will ask for (at least) two param
 
 Main properties are:
 - `name`: The `boneName` of current bone.
+
 - `placeholder`: A `String` in template filenames that will be replaced by `name`
+
 - `createSubfolder`: A `bool` value that, if true, will enclose generated files in a folder named exactly `name`
+
 - `folderPath`: Destination folder path where resolved templates will be installed. If a `destinationBaseFolder` has been specified in main `Bonespec.json`, it will be prepended.
+
 -  `pluginData`: A generic object containing plugin-specific data
+
 - `description`: A descriptive text that will be printed out with `murray bone list`
+
 - `subBones`: A list of bone names that will be included in current resolution
+
 - `files`: A list of file paths (relative to Bonespec.json) with every file template that needs to be copied and resolved.
+
 - `otherFilesRules`: an array of `ReplacingRules` (see below)
 
 ## ReplacingRules
 
-TBD
+Sometimes, after adding a new bone to your project, it's necessary to update other files that have to "recognize" the new entries.
+For instance, on Android, when an `Activity` is added through a Bone, the `manifest.xml` of the entire app needs to be updated with the xml declaration of the activity itself.
+
+This behavior can be achieved with a Replacing Rule, a JSON object made of:
+- `filePath`: full path, relative to current execution directory, containing a single file that needs to be updated with a text resolution
+
+- `placeholder`: a string in target file that will be replaced by current text resolution and then re-added again. This can be a comment or anything your programming language can accept without breaking compilation (e.g: `//MURRAY PLACEHOLDER`), or simply a part of your file that will never change (on an Android manifest, that could be the closing tag of the last activity, `</activity`> 
+
+- `text`: the text (involving *Stencil* text resolution) that will be replaced inside target file
