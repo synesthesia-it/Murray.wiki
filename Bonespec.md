@@ -61,6 +61,6 @@ For instance, on Android, when an `Activity` is added through a Bone, the `manif
 This behavior can be achieved with a Replacing Rule, a JSON object made of:
 - `filePath`: full path, relative to current execution directory, containing a single file that needs to be updated with a text resolution
 
-- `placeholder`: a string in target file that will be replaced by current text resolution and then re-added again. This can be a comment or anything your programming language can accept without breaking compilation (e.g: `//MURRAY PLACEHOLDER`), or simply a part of your file that will never change (on an Android manifest, that could be the closing tag of the last activity, `</activity`> 
+- `placeholder`: a string in target file that will be replaced by current text resolution and then re-added again. This can be a comment or anything your programming language can accept without breaking compilation (e.g: `//MURRAY PLACEHOLDER`), or simply a part of your file that will never change (on an Android manifest, that could be the closing tag of the application object, `</application`> 
 
 - `text`: the text (involving *Stencil* text resolution) that will be replaced inside target file
