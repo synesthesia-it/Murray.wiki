@@ -47,6 +47,8 @@ Main properties are:
 
 - `description`: A descriptive text that will be printed out with `murray bone list`
 
+- `isPrivate`: A boolean value that prevents current bone to be listed in `murray bone list`. This is useful for those bones used as subBones by other templates that wouldn't have a significant meaning if used independently.  
+
 - `subBones`: A list of bone names that will be included in current resolution
 
 - `files`: A list of file paths (relative to Bonespec.json) with every file template that needs to be copied and resolved.
