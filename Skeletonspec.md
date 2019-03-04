@@ -30,7 +30,7 @@ It also includes default placeholders for bone replacements and the definitions 
 ```
 Example command: `murray skeleton new Synesthesia --git "somegiturl"`
 According to this `Skeletonspec.json` file, murray will clone the Skeleton and: 
-- Look for a `Skeleton.txt` file and rename it `Synesthesia.txt"
+- Look for a `Skeleton.txt` file and rename it `Synesthesia.txt`
 - Look for a `SkeletonProject.xcodeproj` folder and rename it `SynesthesiaProject.xcodeproj`
 - Run `sh install.sh` script
 - Initialize an empty local git repository.
