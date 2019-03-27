@@ -65,4 +65,6 @@ This behavior can be achieved with a Replacing Rule, a JSON object made of:
 
 - `placeholder`: a string in target file that will be replaced by current text resolution and then re-added again. This can be a comment or anything your programming language can accept without breaking compilation (e.g: `//MURRAY PLACEHOLDER`), or simply a part of your file that will never change (on an Android manifest, that could be the closing tag of the application object, `</application>` 
 
-- `text`: the text (involving *Stencil* text resolution) that will be replaced inside target file
+- `text`: the text (involving *Stencil* text resolution) that will be replaced inside target file. This value is required but is ignored if `fileTemplate` is used (it this case, leave it blank `""`).
+
+- `fileTemplate` : a path (relative to Bonespec.json file) to a file with contents to use instead of `text`. This is useful if replacements is multiline or too complex to be escaped inside a JSON file. If `fileTemplate` has a value, `text` is ignored.
