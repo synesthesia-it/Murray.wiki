@@ -41,6 +41,8 @@ Main properties are:
 
 - `createSubfolder`: A `bool` value that, if true, will enclose generated files in a folder named exactly `name`
 
+- `folderName`: A `String` optional template value (resolvable against current context) used to name final subfolder of current bone when `createSubfolder` is `true`. If null or not specified, internally defaults to `{{ name }}`
+
 - `folderPath`: Destination folder path where resolved templates will be installed. If a `destinationBaseFolder` has been specified in main `Bonespec.json`, it will be prepended.
 
 -  `pluginData`: A generic object containing plugin-specific data
